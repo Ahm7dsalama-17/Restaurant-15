@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body {
+    background: linear-gradient(135deg,#ba9875 ,#fffefe) ;
+    height: 100vh;
+    font-family: "Cairo", sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+     min-width: 400px;
+    min-height: 200px;
+    background-color: #fffefd;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(252, 151, 27, 0.8);
+}
+.register-box {
+    min-width: 400px;
+    /* height: 100%; */
+    background-color: #fffefd;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(252, 151, 27, 0.8);
+
+}
+.text {
+    text-align: center;;
+}
+
+.text .logo-box  {
+    margin-top: 10px;
+}
+.text .discraption {
+    font-size: 28px;
+    color: #e28a2a;
+    font-weight: 700;
+
+    margin: 10px;
+}
+ /* part form for login - register  */
+.email input ,
+.password input, 
+.full-name input,
+.confirm input {
+    width:90%; 
+    margin: 8px 15px;
+    padding: 14px;
+    border: 1px solid burlywood;
+    border-radius: 10px;
+    font-size: 17px;
+    background-color:  #f8f4ec;
+    transition: 0.6s;
+}
+.email input:focus {
+    background-color: #ead9c9;
+    outline: 1px solid #e28a2a ;
+}
+.password input:focus {
+    background-color: #ead9c9;
+    outline: 1px solid #e28a2a ;
+}
+/* part Register page */
+.full-name input:focus {
+    background-color: #ead9c9;
+    outline: 1px solid #e28a2a ;
+}
+.confirm input:focus {
+    background-color: #ead9c9;
+    outline: 1px solid #e28a2a ;
+}
+
+/* part button  */
+
+.btn {
+    width:90%; 
+    margin: 18px 20px;
+    padding: 14px;
+    border: 1px solid burlywood;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #fa4d14;
+    cursor: pointer;
+    transition: 0.6s;
+}
+.btn:hover {
+        background-color: #e9c7a3;
+        color: #373635;
+}
+.ask {
+    font-weight: 400;
+    text-align: center;
+    font-size: 17px;
+}
+.ask a {
+    color: #fa4d14;
+    text-decoration: none;
+}
+.icon  {
+    text-align: center;
+    padding: 20px;
+    margin: 6px;
+    
+}
+.icon a {
+    background-color:#ded9d9 ;
+    color: #000;
+    padding: 8px 12px;
+    border-radius: 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+.icon i {
+    width: 40px;
+}
+.icon a:hover {
+    color: #e28a2a;
+}
